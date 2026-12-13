@@ -34,5 +34,7 @@ export const PRODUCT_SITES = {
   jellycut: "https://jellycut.werle.app",
 } as const;
 
-// coParents: Website ist live, die App noch nicht im Store.
+// CoParents: Website und App sind live. Der Store-Link steht bewusst NICHT
+// in APP_STORE_URLS, weil AppStoreBanner diese Liste rendert.
 export const COPARENTS_SITE = "https://co.parents.software/";
+export const COPARENTS_APP_STORE = "https://apps.apple.com/de/app/coparents/id6809395187";
