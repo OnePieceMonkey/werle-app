@@ -12,7 +12,7 @@ import FadeInSection from "@/components/FadeInSection";
 import { content } from "@/lib/content";
 import JsonLd from "@/components/JsonLd";
 import { homeJsonLd } from "@/lib/jsonld";
-import { COPARENTS_SITE } from "@/lib/links";
+import { PRODUCT_SITES } from "@/lib/links";
 import styles from "../../(de)/page.module.css";
 
 // English parallel page to app/page.tsx — identical section order, IDs
@@ -142,7 +142,7 @@ export default function HomeEn() {
               title={p.coparents.titlePrefix}
               ariaLabel={p.coparents.ariaLabel}
               description={p.coparents.description}
-              ctaHref={COPARENTS_SITE}
+              href={PRODUCT_SITES.coparents}
               ctaLabel={p.coparents.ctaLabel}
               media={{
                 main: {
@@ -163,11 +163,6 @@ export default function HomeEn() {
                   width: 1024,
                   height: 1024,
                 },
-              }}
-              notify={{
-                product: "coparents",
-                label: p.coparents.notifyLabel!,
-                ariaLabel: p.coparents.notifyAriaLabel!,
               }}
             />
           </FadeInSection>

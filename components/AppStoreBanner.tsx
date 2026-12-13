@@ -11,6 +11,7 @@ const APPS = [
   { id: "pulsegate", name: "Pulse Gate: Echo Shift" },
   { id: "alibi", name: "Das Verhör" },
   { id: "jellycut", name: "JellyCut" },
+  { id: "coparents", name: "CoParents" },
 ] as const;
 type AppId = (typeof APPS)[number]["id"];
 
@@ -18,6 +19,7 @@ const STORE_URL: Record<AppId, string> = {
   pulsegate: APP_STORE_URLS.pulsegate,
   alibi: APP_STORE_URLS.alibi,
   jellycut: APP_STORE_URLS.jellycut,
+  coparents: APP_STORE_URLS.coparents,
 };
 
 const DISMISS_KEY = "werle-app-banner-dismissed";

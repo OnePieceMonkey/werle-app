@@ -1,11 +1,11 @@
 import type { Locale } from "@/lib/content";
-import { APP_STORE_URLS, BOOK_SITE } from "@/lib/links";
+import { APP_STORE_URLS, BOOK_SITE, PRODUCT_SITES } from "@/lib/links";
 import { SITE_URL } from "@/lib/seo";
 
 const ORG_ID = `${SITE_URL}/#organization`;
 
 // Nur belegte Felder. Keine Bewertungen, keine ISBN/Preise (stehen nirgends
-// im Repo). coParents bekommt kein Schema, solange es keinen Store-Eintrag gibt.
+// im Repo). CoParents: Anbieter im Store ist nicht Werle Technologies, daher ohne author.
 export function homeJsonLd(locale: Locale) {
   const org = {
     "@context": "https://schema.org",
@@ -44,6 +44,15 @@ export function homeJsonLd(locale: Locale) {
     operatingSystem: "iOS",
     author: { "@id": ORG_ID },
   });
+  const coparents = {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    name: "CoParents",
+    url: PRODUCT_SITES.coparents,
+    installUrl: APP_STORE_URLS.coparents,
+    applicationCategory: "LifestyleApplication",
+    operatingSystem: "iOS",
+  };
   return [
     org,
     website,
@@ -51,5 +60,6 @@ export function homeJsonLd(locale: Locale) {
     app("Pulse Gate: Echo Shift", APP_STORE_URLS.pulsegate, "https://pulsegate.werle.app"),
     app("Das Verhör", APP_STORE_URLS.alibi, "https://verhoer.werle.app"),
     app("JellyCut", APP_STORE_URLS.jellycut, "https://jellycut.werle.app"),
+    coparents,
   ];
 }

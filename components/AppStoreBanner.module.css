@@ -39,6 +39,11 @@
     --accent-ink: #10240a;
   }
 
+  .coparents {
+    --accent: var(--coral);
+    --accent-ink: #2a1208;
+  }
+
   .close {
     flex: 0 0 auto;
     width: 32px;

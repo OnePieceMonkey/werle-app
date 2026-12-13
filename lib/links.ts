@@ -26,15 +26,12 @@ export const APP_STORE_URLS = {
   pulsegate: "https://apps.apple.com/app/id6788528869",
   alibi: "https://apps.apple.com/de/app/id6797754222",
   jellycut: "https://apps.apple.com/app/id6817272978",
+  coparents: "https://apps.apple.com/de/app/coparents/id6809395187",
 } as const;
 
 export const PRODUCT_SITES = {
   pulsegate: "https://pulsegate.werle.app",
   alibi: "https://verhoer.werle.app",
   jellycut: "https://jellycut.werle.app",
+  coparents: "https://co.parents.software/",
 } as const;
-
-// CoParents: Website und App sind live. Der Store-Link steht bewusst NICHT
-// in APP_STORE_URLS, weil AppStoreBanner diese Liste rendert.
-export const COPARENTS_SITE = "https://co.parents.software/";
-export const COPARENTS_APP_STORE = "https://apps.apple.com/de/app/coparents/id6809395187";

@@ -2,8 +2,6 @@ import {
   APP_STORE_URLS,
   BOOK_LINKS,
   BOOK_SITE,
-  COPARENTS_APP_STORE,
-  COPARENTS_SITE,
   PRODUCT_SITES,
 } from "@/lib/links";
 import { SITE_URL } from "@/lib/seo";
@@ -33,7 +31,7 @@ Englische Fassung der Startseite: ${SITE_URL}/en
 - [Das Verhör](${APP_STORE_URLS.alibi}): Krimi-Rätsel, ein Fall pro Tag, weltweit derselbe. Drei Verdächtige, vierzehn Fragen. Gesucht sind der Täter und der Widerspruch, der ihn überführt. Website: ${PRODUCT_SITES.alibi}
 - [JellyCut](${APP_STORE_URLS.jellycut}): Früchte aus Wackelpudding mit dem Messer schneiden, jedes Stück wackelt weiter. Drei Minuten gratis, dann ein kleiner Einmalkauf. Keine Werbung. Website: ${PRODUCT_SITES.jellycut}
 - [Pulse Gate: Echo Shift](${APP_STORE_URLS.pulsegate}): Timing-Spiel mit 200 Leveln. Ein Antippen legt den Winkel fest, der Puls muss durch die Gates. Website: ${PRODUCT_SITES.pulsegate}
-- [CoParents](${COPARENTS_APP_STORE}): App für getrennte Eltern. Wechselkalender, Ausgaben teilen, Übergaben planen, Chat. Website: ${COPARENTS_SITE}
+- [CoParents](${APP_STORE_URLS.coparents}): App für getrennte Eltern. Wechselkalender, Ausgaben teilen, Übergaben planen, Chat. Website: ${PRODUCT_SITES.coparents}
 
 ## Über Patrick Werle
 

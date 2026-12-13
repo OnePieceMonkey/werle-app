@@ -1,5 +1,5 @@
 import { describe, expect, test } from "vitest";
-import { APP_STORE_URLS, BOOK_LINKS, COPARENTS_APP_STORE } from "@/lib/links";
+import { APP_STORE_URLS, BOOK_LINKS } from "@/lib/links";
 import { GET } from "./route";
 
 describe("GET /llms.txt", () => {
@@ -17,7 +17,6 @@ describe("GET /llms.txt", () => {
     for (const url of [
       ...Object.values(BOOK_LINKS).filter(Boolean),
       ...Object.values(APP_STORE_URLS),
-      COPARENTS_APP_STORE,
     ]) {
       expect(body).toContain(url);
     }

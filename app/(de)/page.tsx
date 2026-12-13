@@ -11,7 +11,7 @@ import ArrivalSection from "@/components/ArrivalSection";
 import FadeInSection from "@/components/FadeInSection";
 import JsonLd from "@/components/JsonLd";
 import { homeJsonLd } from "@/lib/jsonld";
-import { COPARENTS_SITE } from "@/lib/links";
+import { PRODUCT_SITES } from "@/lib/links";
 import styles from "./page.module.css";
 
 export default function Home() {
@@ -122,37 +122,32 @@ export default function Home() {
           <FadeInSection>
             <ProductCard
               variant="coparents"
-              status="In Entwicklung"
+              status="Live im App Store"
               accent="coral"
-              title="coParents"
-              ariaLabel="coParents — in Entwicklung — co.parents.software"
+              title="CoParents"
+              ariaLabel="CoParents — co.parents.software"
               description="Wechselkalender mit farbcodierten Tagen, Ausgaben-Splitting, Übergabe-Koordination und Chat — für Eltern, die gemeinsam ein Kind großziehen, auch getrennt."
-              ctaHref={COPARENTS_SITE}
+              href={PRODUCT_SITES.coparents}
               ctaLabel="co.parents.software"
               media={{
                 main: {
                   src: "/images/coparents-kalender.png",
-                  alt: "coParents — Wechselkalender mit farbcodierten Tagen und Übergabe-Countdown",
+                  alt: "CoParents — Wechselkalender mit farbcodierten Tagen und Übergabe-Countdown",
                   width: 1320,
                   height: 2868,
                 },
                 secondary: {
                   src: "/images/coparents-uebersicht.png",
-                  alt: "coParents — Übersichts-Screen",
+                  alt: "CoParents — Übersichts-Screen",
                   width: 1320,
                   height: 2868,
                 },
                 icon: {
                   src: "/images/coparents-icon.png",
-                  alt: "coParents App-Icon — zwei überlappende Kreise",
+                  alt: "CoParents App-Icon — zwei überlappende Kreise",
                   width: 1024,
                   height: 1024,
                 },
-              }}
-              notify={{
-                product: "coparents",
-                label: "Bescheid sagen, wenn's da ist",
-                ariaLabel: "Benachrichtigung, wenn coParents verfügbar ist",
               }}
             />
           </FadeInSection>
